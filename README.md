@@ -27,7 +27,7 @@ The model (C=64) runs at about 48 FPS on an NVIDIA A40 with 320×320 inputs. OIS
 ## 📦 Installation
 
 ```bash
-git clone <this-repository>
+git clone https://github.com/AlbertTJU/CPDNet.git
 cd CPDNet
 pip install -r requirements.txt
 
