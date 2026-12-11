@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Editors
+.idea/
+.vscode/
+.DS_Store
+
+# Data and experiment outputs
+data/
+datasets/
+runs/
+outputs/
+results/
+checkpoints/
+
+# Model weights and prediction files
+*.pt
+*.pth
+*.ckpt
+*.mat
+
+# Logs
+*.log

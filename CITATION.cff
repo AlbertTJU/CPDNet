@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "CPD-Net: Cycle Pixel Difference Network for Crisp Edge Detection"
+type: software
+license: MIT
+authors:
+  - family-names: Liu
+    given-names: Changsong
+  - family-names: Zhang
+    given-names: Wei
+  - family-names: Liu
+    given-names: Yanyan
+  - family-names: Li
+    given-names: Mingyang
+  - family-names: Li
+    given-names: Wenlin
+  - family-names: Fan
+    given-names: Yifeng
+  - family-names: Bai
+    given-names: Xiangnan
+  - family-names: Zhang
+    given-names: Liang
+preferred-citation:
+  type: article
+  title: "Cycle pixel difference network for crisp edge detection"
+  authors:
+    - family-names: Liu
+      given-names: Changsong
+    - family-names: Zhang
+      given-names: Wei
+    - family-names: Liu
+      given-names: Yanyan
+    - family-names: Li
+      given-names: Mingyang
+    - family-names: Li
+      given-names: Wenlin
+    - family-names: Fan
+      given-names: Yifeng
+    - family-names: Bai
+      given-names: Xiangnan
+    - family-names: Zhang
+      given-names: Liang
+  journal: "Neurocomputing"
+  volume: 619
+  start: 129153
+  year: 2025
+  doi: "10.1016/j.neucom.2024.129153"
