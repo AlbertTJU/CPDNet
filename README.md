@@ -69,27 +69,6 @@ python test.py \
   --save-dir runs/eval_bsds500
 ```
 
-Predictions are written as 8-bit PNG files and MATLAB `.mat` files. ODS/OIS/AP are computed with the standard BSDS boundary benchmark (MATLAB); the Python code only produces the prediction maps.
-
-Other entry points:
-
-```bash
-# single image / directory
-python tools/predict.py --input path/to/image.jpg --checkpoint model.pt --output runs/predict
-
-# NYUD-v2 RGB + HHA fusion
-python tools/test_nyud_rgb_hha.py --data-path /path/to/NYUD \
-  --rgb-checkpoint rgb.pt --hha-checkpoint hha.pt
-
-# CID
-python tools/test_cid.py --images /path/to/CID/images --checkpoint model.pt
-
-# inference speed
-python tools/benchmark_fps.py --checkpoint model.pt --input-size 320 320 --batch-size 16
-```
-
-Pretrained weights are not distributed with this repository; train a model or provide your own checkpoint matching the released C=64 architecture.
-
 ## 📁 Repository layout
 
 ```text
